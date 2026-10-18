@@ -182,6 +182,7 @@ return [
         'rulePermission' => 'izin',
         'ruleSubjectType' => 'paylaşılacak kişi veya grup',
         'serverAccessMode' => 'sunucu erişimi',
+        'serverKey' => 'sunucu anahtarı',
         'smtpEncryption' => 'şifreleme',
         'smtpFromAddress' => 'gönderen adresi',
         'smtpFromName' => 'gönderen adı',
@@ -198,5 +199,7 @@ return [
         'user_group_ids' => 'kullanıcı grupları',
         'username' => 'kullanıcı adı',
         'version' => 'sürüm',
+        'wsIdUrl' => 'ID sunucusu URL’si',
+        'wsRelayUrl' => 'relay sunucusu URL’si',
     ],
 ];
