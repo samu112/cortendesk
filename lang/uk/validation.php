@@ -181,6 +181,7 @@ return [
         'rulePermission' => 'дозвіл',
         'ruleSubjectType' => 'надати доступ',
         'serverAccessMode' => 'режим доступу до сервера',
+        'serverKey' => 'ключ сервера',
         'smtpEncryption' => 'шифрування',
         'smtpFromAddress' => 'адреса відправника',
         'smtpFromName' => 'ім’я відправника',
@@ -197,5 +198,7 @@ return [
         'user_group_ids' => 'групи користувачів',
         'username' => 'ім’я користувача',
         'version' => 'версія',
+        'wsIdUrl' => 'URL ID-сервера',
+        'wsRelayUrl' => 'URL ретрансляційного сервера',
     ],
 ];
